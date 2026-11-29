@@ -1,4 +1,7 @@
 {
+  "meta": {
+    "projectsIntro": "Open-source projects I've contributed to have accumulated over 1.7k stars on GitHub and more than 1.5M downloads on Hugging Face."
+  },
   "basics": {
     "name": "Jonathan Geuter",
     "image": "prof_pic.jpg",
