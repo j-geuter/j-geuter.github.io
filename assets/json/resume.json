@@ -175,7 +175,7 @@
     {
       "name": "Beyond the Point Mass: Acceptance-Derived Weights and Distributional Losses for Speculative Decoding",
       "publisher": "In submission",
-      "authors": ["Tianyu Wu", "Zhuohan Wang", "Jonathan Geuter", "Yu Yao", "Weifan Jiang", "Chengxi Zhang", "Ju Li", "Minlan Yu"],
+      "authors": ["Tianyu Wu*", "Zhuohan Wang*", "Jonathan Geuter*", "Yu Yao*", "Weifan Jiang", "Chengxi Zhang", "Ju Li", "Minlan Yu"],
       "date": "2026-10-20",
       "url": "https://arxiv.org/abs/2610.28355",
       "summary": ""
@@ -263,7 +263,7 @@
     {
       "name": "Universal Neural Optimal Transport",
       "publisher": "ICML 2025, Vancouver, Canada",
-      "authors": ["Jonathan Geuter","Gregor Kornhardt","Ingimar Tomasson","Vaios Laschos"],
+      "authors": ["Jonathan Geuter*","Gregor Kornhardt*","Ingimar Tomasson*","Vaios Laschos"],
       "date": "2025-05",
       "url": "https://openreview.net/forum?id=t10fde8tQ7",
       "summary": ""
