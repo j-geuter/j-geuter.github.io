@@ -168,6 +168,14 @@
   ],
   "publications": [
     {
+      "name": "Jevidence: Evidence for System One Model Decisions",
+      "publisher": "Preprint",
+      "authors": ["Andrew Cheng", "Jonathan Geuter", "David Alvarez-Melis", "Adityanarayanan Radhakrishnan"],
+      "date": "2026-11-26",
+      "url": "https://arxiv.org/abs/2611.36493",
+      "summary": ""
+    },
+    {
       "name": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
       "publisher": "Technical Report",
       "authors": ["K2 Team"],
