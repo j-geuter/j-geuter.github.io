@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="270" viewBox="0 0 820 270" role="img" aria-label="Diagram: context tokens pass through the frozen AR weights to give next-token probabilities; a block of random tokens passes through the same weights plus LoRA adapters to give a draft of four tokens.">
+<style>
+text { font-family: 'Noto Sans', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+.dg-t { fill: #16181d; font-size: 15px; }
+.dg-small { fill: #6b7280; font-size: 12.5px; }
+.dg-cap { fill: #4a4f5c; font-size: 13px; font-weight: 600; }
+.dg-m { fill: rgb(49, 92, 246); font-size: 16px; font-weight: 600; }
+.dg-tok { fill: #f3f5f8; stroke: #c9ced8; stroke-width: 1.2; }
+.dg-mask { fill: #ffffff; stroke: rgb(49, 92, 246); stroke-width: 1.4; stroke-dasharray: 4 3; }
+.dg-draft { fill: #eaf0fe; stroke: rgb(49, 92, 246); stroke-width: 1.4; }
+.dg-w { fill: #ffffff; stroke: #7d8496; stroke-width: 1.6; }
+.dg-lora { fill: rgb(49, 92, 246); }
+.dg-lt { fill: #ffffff; font-size: 15px; font-weight: 700; }
+.dg-lsmall { fill: #dfe7ff; font-size: 11.5px; }
+.dg-ok { fill: #e1f5ec; stroke: #0f7a55; stroke-width: 1.4; }
+.dg-okt { fill: #0b5c40; font-size: 15px; font-weight: 600; }
+.dg-bad { fill: #fde3e1; stroke: #c62828; stroke-width: 1.4; }
+.dg-badt { fill: #a61f1f; font-size: 15px; font-weight: 600; }
+.dg-off { fill: #f7f8fa; stroke: #e0e4eb; stroke-width: 1.2; }
+.dg-offt { fill: #a3a9b6; font-size: 15px; }
+.dg-strike { stroke: #a3a9b6; stroke-width: 1.5; }
+.dg-arrow { stroke: #7d8496; stroke-width: 1.6; }
+.dg-arrowhead { fill: #7d8496; }
+.dg-link { stroke: #b6bcc8; stroke-width: 1.4; stroke-dasharray: 4 4; }
+.dg-q { fill: #f3ebfc; stroke: #8b3dd9; stroke-width: 1.6; }
+.dg-qt { fill: #5b1f99; font-size: 15px; font-weight: 700; }
+.dg-exact { fill: #fff3dc; stroke: #c27a00; stroke-width: 1.4; }
+.dg-exactt { fill: #8a5300; font-size: 15px; font-weight: 600; }
+.dg-exacts { fill: #a86a00; font-size: 12.5px; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+          <defs><marker id="dg-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="dg-arrowhead"></path></marker></defs>
+          <text x="20" y="30" class="dg-cap">Context the model has already seen</text>
+          <rect x="20" y="42" width="68" height="40" rx="6" class="dg-tok"></rect><text x="54" y="67" class="dg-t" text-anchor="middle">The</text>
+          <rect x="96" y="42" width="68" height="40" rx="6" class="dg-tok"></rect><text x="130" y="67" class="dg-t" text-anchor="middle">cat</text>
+          <rect x="172" y="42" width="68" height="40" rx="6" class="dg-tok"></rect><text x="206" y="67" class="dg-t" text-anchor="middle">sat</text>
+          <line x1="248" y1="62" x2="298" y2="62" class="dg-arrow" marker-end="url(#dg-arr)"></line>
+          <rect x="304" y="34" width="220" height="56" rx="8" class="dg-w"></rect>
+          <text x="414" y="58" class="dg-t" text-anchor="middle">AR weights θ</text><text x="414" y="77" class="dg-small" text-anchor="middle">frozen</text>
+          <line x1="528" y1="62" x2="578" y2="62" class="dg-arrow" marker-end="url(#dg-arr)"></line>
+          <text x="588" y="58" class="dg-t">Next-token probabilities</text><text x="588" y="77" class="dg-small">used to check the draft</text>
+
+          <line x1="414" y1="94" x2="414" y2="170" class="dg-link"></line>
+          <text x="424" y="137" class="dg-small">same network; adapters on only for the noisy positions</text>
+
+          <text x="20" y="170" class="dg-cap">Noisy block (random tokens)</text>
+          <rect x="20" y="182" width="54" height="40" rx="6" class="dg-mask"></rect><text x="47" y="207" class="dg-m" text-anchor="middle">zq</text>
+          <rect x="82" y="182" width="54" height="40" rx="6" class="dg-mask"></rect><text x="109" y="207" class="dg-m" text-anchor="middle">47</text>
+          <rect x="144" y="182" width="54" height="40" rx="6" class="dg-mask"></rect><text x="171" y="207" class="dg-m" text-anchor="middle">ox</text>
+          <rect x="206" y="182" width="54" height="40" rx="6" class="dg-mask"></rect><text x="233" y="207" class="dg-m" text-anchor="middle">&#38;</text>
+          <line x1="266" y1="202" x2="298" y2="202" class="dg-arrow" marker-end="url(#dg-arr)"></line>
+          <rect x="304" y="174" width="148" height="56" rx="8" class="dg-w"></rect>
+          <text x="378" y="198" class="dg-t" text-anchor="middle">AR weights θ</text><text x="378" y="217" class="dg-small" text-anchor="middle">frozen</text>
+          <rect x="458" y="174" width="66" height="56" rx="8" class="dg-lora"></rect>
+          <text x="491" y="198" class="dg-lt" text-anchor="middle">+ Δθ</text><text x="491" y="217" class="dg-lsmall" text-anchor="middle">LoRA</text>
+          <line x1="528" y1="202" x2="578" y2="202" class="dg-arrow" marker-end="url(#dg-arr)"></line>
+          <rect x="588" y="182" width="52" height="40" rx="6" class="dg-draft"></rect><text x="614" y="207" class="dg-t" text-anchor="middle">on</text>
+          <rect x="644" y="182" width="52" height="40" rx="6" class="dg-draft"></rect><text x="670" y="207" class="dg-t" text-anchor="middle">the</text>
+          <rect x="700" y="182" width="52" height="40" rx="6" class="dg-draft"></rect><text x="726" y="207" class="dg-t" text-anchor="middle">red</text>
+          <rect x="756" y="182" width="52" height="40" rx="6" class="dg-draft"></rect><text x="782" y="207" class="dg-t" text-anchor="middle">mat</text>
+          <text x="588" y="246" class="dg-small">a draft of 4 tokens, in one forward pass</text>
+        </svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="240" viewBox="0 0 820 240" role="img" aria-label="Diagram: one parallel draft pass proposes New or San for position 1 and York or Francisco for position 2. Without the causal head the draft can read New Francisco and is rejected at position 2. With the causal head, position 2 uses the drafted token New and picks York, and both tokens are accepted.">
+<style>
+text { font-family: 'Noto Sans', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+.dg-t { fill: #16181d; font-size: 15px; }
+.dg-small { fill: #6b7280; font-size: 12.5px; }
+.dg-cap { fill: #4a4f5c; font-size: 13px; font-weight: 600; }
+.dg-m { fill: rgb(49, 92, 246); font-size: 16px; font-weight: 600; }
+.dg-tok { fill: #f3f5f8; stroke: #c9ced8; stroke-width: 1.2; }
+.dg-mask { fill: #ffffff; stroke: rgb(49, 92, 246); stroke-width: 1.4; stroke-dasharray: 4 3; }
+.dg-draft { fill: #eaf0fe; stroke: rgb(49, 92, 246); stroke-width: 1.4; }
+.dg-w { fill: #ffffff; stroke: #7d8496; stroke-width: 1.6; }
+.dg-lora { fill: rgb(49, 92, 246); }
+.dg-lt { fill: #ffffff; font-size: 15px; font-weight: 700; }
+.dg-lsmall { fill: #dfe7ff; font-size: 11.5px; }
+.dg-ok { fill: #e1f5ec; stroke: #0f7a55; stroke-width: 1.4; }
+.dg-okt { fill: #0b5c40; font-size: 15px; font-weight: 600; }
+.dg-bad { fill: #fde3e1; stroke: #c62828; stroke-width: 1.4; }
+.dg-badt { fill: #a61f1f; font-size: 15px; font-weight: 600; }
+.dg-off { fill: #f7f8fa; stroke: #e0e4eb; stroke-width: 1.2; }
+.dg-offt { fill: #a3a9b6; font-size: 15px; }
+.dg-strike { stroke: #a3a9b6; stroke-width: 1.5; }
+.dg-arrow { stroke: #7d8496; stroke-width: 1.6; }
+.dg-arrowhead { fill: #7d8496; }
+.dg-link { stroke: #b6bcc8; stroke-width: 1.4; stroke-dasharray: 4 4; }
+.dg-q { fill: #f3ebfc; stroke: #8b3dd9; stroke-width: 1.6; }
+.dg-qt { fill: #5b1f99; font-size: 15px; font-weight: 700; }
+.dg-exact { fill: #fff3dc; stroke: #c27a00; stroke-width: 1.4; }
+.dg-exactt { fill: #8a5300; font-size: 15px; font-weight: 600; }
+.dg-exacts { fill: #a86a00; font-size: 12.5px; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+          <defs><marker id="dg-arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="dg-arrowhead"></path></marker></defs>
+          <text x="20" y="66" class="dg-cap">One parallel draft pass</text>
+          <rect x="20" y="100" width="100" height="40" rx="6" class="dg-tok"></rect><text x="70" y="125" class="dg-t" text-anchor="middle">… visited</text>
+          <rect x="132" y="80" width="96" height="34" rx="6" class="dg-draft"></rect><text x="180" y="102" class="dg-t" text-anchor="middle">New</text>
+          <rect x="132" y="126" width="96" height="34" rx="6" class="dg-draft"></rect><text x="180" y="148" class="dg-t" text-anchor="middle">San</text>
+          <rect x="240" y="80" width="112" height="34" rx="6" class="dg-draft"></rect><text x="296" y="102" class="dg-t" text-anchor="middle">York</text>
+          <rect x="240" y="126" width="112" height="34" rx="6" class="dg-draft"></rect><text x="296" y="148" class="dg-t" text-anchor="middle">Francisco</text>
+          <text x="180" y="180" class="dg-small" text-anchor="middle">position 1</text>
+          <text x="296" y="180" class="dg-small" text-anchor="middle">position 2</text>
+          <line x1="366" y1="112" x2="420" y2="62" class="dg-arrow" marker-end="url(#dg-arr3)"></line>
+          <line x1="366" y1="128" x2="420" y2="190" class="dg-arrow" marker-end="url(#dg-arr3)"></line>
+
+          <text x="436" y="66" class="dg-t" font-weight="600">Without causal head</text>
+          <rect x="614" y="40" width="76" height="40" rx="6" class="dg-ok"></rect><text x="652" y="65" class="dg-okt" text-anchor="middle">✓ New</text>
+          <rect x="696" y="40" width="108" height="40" rx="6" class="dg-bad"></rect><text x="750" y="65" class="dg-badt" text-anchor="middle">✗ Francisco</text>
+
+          <text x="436" y="196" class="dg-t" font-weight="600">With causal head</text>
+          <path d="M652,170 C672,138 730,138 750,168" class="dg-arrow" fill="none" marker-end="url(#dg-arr3)"></path>
+          <rect x="614" y="172" width="76" height="40" rx="6" class="dg-ok"></rect><text x="652" y="197" class="dg-okt" text-anchor="middle">✓ New</text>
+          <rect x="696" y="172" width="108" height="40" rx="6" class="dg-ok"></rect><text x="750" y="197" class="dg-okt" text-anchor="middle">✓ York</text>
+        </svg>
