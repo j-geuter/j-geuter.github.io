@@ -30,7 +30,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-unlocking-lossless-speedups-in-llms-via-discrete-diffusion",
+        },{id: "post-uno-plus-improved-training-recipes-for-diffusion-augmented-llms",
+        
+          title: "Uno-Plus: Improved Training Recipes for Diffusion-augmented LLMs",
+        
+        description: "Uno-Plus keeps the diffusion-augmented architecture and lossless verification of Uno, and adds a curriculum-free training recipe on open prompts, a lightweight causal draft head, and a cheaper draft pathway. It is faster than Uno at every concurrency while using 79% less training compute.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/uno-plus/";
+          
+        },
+      },{id: "post-unlocking-lossless-speedups-in-llms-via-discrete-diffusion",
         
           title: "Unlocking Lossless Speedups in LLMs via Discrete Diffusion",
         
@@ -76,7 +87,7 @@ ninja.data = [{
           section: "News",},{id: "news-two-new-follow-up-works-to-boomerang-distillation-out-understanding-layer-patching-in-model-size-interpolation-accepted-to-the-adaptfm-workshop-at-icml-2026-and-thinking-at-the-right-size-amortized-distillation-across-post-trained-llms-accepted-to-emnlp-2026-these-papers-explore-extending-boomerang-distillation-to-post-trained-models-and-better-understanding-its-layer-patching-mechanism",
           title: 'Two new follow-up works to boomerang distillation out: Understanding Layer Patching in Model...',
           description: "",
-          section: "News",},{id: "news-i-helped-train-ifm-s-suite-of-fully-open-source-language-models-coming-in-sizes-from-0-9b-to-375b-we-also-developed-uno-a-lossless-discrete-diffusion-framework-which-accelerates-decoding-by-up-to-2-5x-compared-to-autoregressive-sampling-we-provide-uno-adapters-for-qwen3-8b-and-our-own-0-9b-and-7b-models-check-out-the-paper-unlocking-lossless-speedups-in-llms-via-discrete-diffusion-1-trending-paper-on-hugging-face-upon-release-technical-report-and-the-blog-post",
+          section: "News",},{id: "news-i-helped-train-ifm-s-suite-of-fully-open-source-language-models-coming-in-sizes-from-0-9b-to-375b-we-also-developed-uno-a-lossless-discrete-diffusion-framework-which-accelerates-decoding-by-up-to-2-5x-compared-to-autoregressive-sampling-we-provide-uno-adapters-for-qwen3-8b-and-our-own-0-9b-and-7b-models-check-out-the-paper-unlocking-lossless-speedups-in-llms-via-discrete-diffusion-1-trending-paper-on-hugging-face-upon-release-technical-report-the-most-detailed-technical-report-about-any-open-source-llm-fleet-to-date-and-the-blog-post",
           title: 'I helped train IFM’s suite of fully open-source language models, coming in sizes...',
           description: "",
           section: "News",},{id: "news-our-paper-understanding-layer-patching-in-model-size-interpolation-was-accepted-to-neurips-2026",
