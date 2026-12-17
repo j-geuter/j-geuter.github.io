@@ -102,7 +102,7 @@
       "startDate": "2026-05-17",
       "endDate": "2026-09-01",
       "summary": "",
-      "highlights": ["Trained <a href='https://arxiv.org/abs/2609.04010'>discrete diffusion adapters</a> (#1 trending paper on HF upon release) for in-house <a href='https://huggingface.co/collections/IFM/k2-horizon'>K2 Horizon language model fleet</a>"]
+      "highlights": ["Trained <a href='https://arxiv.org/abs/2609.04010'>discrete diffusion adapters</a> (<strong>#1 trending paper on HF</strong> upon release; <a href='https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026'><strong>alphaXiv Top 100 AI Papers of 2026</strong></a>) for in-house <a href='https://huggingface.co/collections/IFM/k2-horizon'>K2 Horizon language model fleet</a>"]
     },
     {
       "name": "Harvard University",
